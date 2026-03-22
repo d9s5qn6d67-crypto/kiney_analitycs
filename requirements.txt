@@ -1,0 +1,7 @@
+python-telegram-bot
+sqlalchemy
+fastapi
+uvicorn
+fitparse
+psycopg[binary]
+alembic
